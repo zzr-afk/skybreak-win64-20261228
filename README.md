@@ -1,8 +1,10 @@
 # 云海破晓
 
-**[下载 Windows 64 位试玩包 ↓](https://github.com/zzr-afk/skybreak-win64-20261228/releases/download/win64-20261230/Skybreak-win64.zip)**　·　[发布页](https://github.com/zzr-afk/skybreak-win64-20261228/releases/tag/win64-20261230)
+**[下载 Windows 64 位试玩包 ↓](https://github.com/zzr-afk/skybreak-win64-20261228/releases/download/win64-20261230-echo/Skybreak-win64.zip)**　·　[发布页](https://github.com/zzr-afk/skybreak-win64-20261228/releases/tag/win64-20261230-echo)
 
 单人或同屏双人弹幕射击。从海岛机场到双星之间，四架战机，连续八关，下载后离线可玩。
+
+**乔穗的新大招「星晶齐放」**　按 K 清除普通敌弹，全屏亮起 32 簇细星芒，随后分四批炸开。192 枚碎片先向外散射，再分头追敌。只剩首领时，碎片会集中攻击。
 
 ## 第一次起飞
 
@@ -24,7 +26,7 @@
 | 许凛 | 苍隼 | 带着持续闪电横扫，触发雷印 |
 | 陆夏 | 蜂群 | 沿航迹布置僚机，全队向前轰击 |
 | 沈澜 | 棱镜 | 按当前挡位放出贯穿波、追踪脉冲或环形冲击波 |
-| 乔穗 | 回音 | 两翼交替发射八环，横移改变回旋路线 |
+| 乔穗 | 回音 | 两翼交替发射八环，金环穿敌，紫环折返追击 |
 
 每种单人和双人搭档都有自己的胜利图和战败图。结算按 **F2** 看整图，**F6** 回看本局。击破最终首领，参战的飞行员各得一颗通关星。不同难度、单人、双人都算。集齐四人后解锁合照。在标题按 **F2** 进入画册，按 **Tab** 切换分类。
 
@@ -47,8 +49,8 @@
 
 ## 文件校验
 
-2026-12-30 · Windows x64 · 318,482,918 字节
+2026-12-31 · Windows x64 · 318,484,820 字节
 
-    8da30a1d20833ce8f52285e74a2adea225230d7ba5f87d75529dc2c20379effd  Skybreak-win64.zip
+    bf8266aec24e04785b60e573881dc88279d036fae2ae4798a7d5c1af6c061b90  Skybreak-win64.zip
 
 GitHub 的 Source code 和 Code → Download ZIP 只包含本页说明。下载游戏请选择上面的试玩包。
